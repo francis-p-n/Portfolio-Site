@@ -6,9 +6,77 @@
    id          slug used for the article window (keep it URL-safe)
    date        ISO date, drives the sort order and the byline
    highlight   the one post featured at the top of the window
+   url         the post on Medium, if it is there too
+   summary     true when `body` is only an overview and the full text is at `url`
    body        markdown — parsed at open time
    ============================================================ */
 export const ARTICLES = [
+  {
+    id: 'christian-holiness-love-of-neighbour',
+    title: 'What Is Christian Holiness and Why Love of Neighbour Is the Proof',
+    date: '2026-11-03',
+    description: 'Holiness is not a private feeling or a correct set of beliefs but a love that has to go somewhere, and the people around us are where it shows.',
+    tags: ['Faith', 'Christian Living'],
+    img: '',
+    url: 'https://medium.com/@francis.pn/what-is-christian-holiness-and-why-love-of-neighbour-is-the-proof-93a40b34bf42',
+    summary: true,
+    highlight: true,
+    body: `*This is a summary. The full piece is on Medium.*
+
+The piece opens on three stories of holiness in practice.
+
+- **John Paul II.** In December 1983, two years after he was shot, he went to Rebibbia prison and forgave Mehmet Ali Agca face to face.
+- **Maximilian Kolbe.** At Auschwitz he offered to take the place of Franciszek Gajowniczek and died in the starvation bunker.
+- **The martyrs of Libya, 2015.** Twenty Coptic Christians from Egypt were killed alongside Matthew Ayariga from Ghana, who stood with them and said their God was his God.
+
+From there I argue that holiness is more than inner devotion or right doctrine. A real relationship with Christ has to produce love for the people around us, because the two great commandments come as a pair (Matthew 22:37–39). If God is love (1 John 4:8), then holiness has to be visible, a light that is not hidden (Matthew 5:14). For a lot of people, the way we treat them is the only Gospel they will ever read.
+
+The three stories share one root: a love so full that it overflows onto the people around it.`,
+  },
+
+  {
+    id: 'is-liturgy-natural',
+    title: 'Is Liturgy Natural?',
+    date: '2026-11-18',
+    description: 'Churches across languages and denominations keep landing on the same shape of worship. Is that just inheritance, or an order written into creation itself?',
+    tags: ['Faith', 'Liturgy'],
+    img: '',
+    url: 'https://medium.com/@francis.pn/is-liturgy-natural-9c23d4921366',
+    summary: true,
+    body: `*This is a summary. The full piece is on Medium.*
+
+Walk into most churches, in almost any language or denomination, and the service follows a similar order: gathering, the Word, the table, and a sending out. This piece asks why.
+
+- **Where the word comes from.** *Leitourgia* was ordinary Greek for a public service. The popular "work of the people" reading is contested, and the earliest Christian descriptions, like Justin Martyr's account of Sunday worship in Rome around 150, already show the fourfold shape.
+- **Order in creation.** Genesis 1 is a story of ordering, and Paul asks that worship be done "decently and in order" (1 Corinthians 14:40). Augustine called peace "the tranquillity of order".
+- **When form goes dead.** The prophets warn against worship that is only lip service (Isaiah 29:13, Amos 5:21–24). But Jesus himself gave a set prayer (Matthew 6:9), and repetition, as James K. A. Smith argues, is what forms us.
+- **The sending matters.** Liturgy does not end at the altar. It sends people out into the week.
+
+The conclusion: liturgy, at its core, is meant to draw us into a rhythm that promotes worship.`,
+  },
+
+  {
+    id: 'love-of-the-king-reciprocated',
+    title: 'The Love of the King, Reciprocated',
+    date: '2026-11-21',
+    description: 'A King who loves first asks for love in return, and on Christ the King Sunday the Gospel says exactly where that love is supposed to land.',
+    tags: ['Faith', 'Reflection'],
+    img: '',
+    url: 'https://medium.com/@francis.pn/the-love-of-the-king-reciprocated-ff4a13eef695',
+    summary: true,
+    body: `*This is a summary. The full piece is on Medium.*
+
+Written for Christ the King Sunday, the last Sunday before Advent, around the Gospel of the sheep and the goats (Matthew 25:31–46).
+
+"Jesus is King" is easy to say without picturing it. Scripture's claim is total: all authority (Matthew 28:18), all things held together in Him (Colossians 1:17). If the world does not look ruled, that is because His kingdom is not from this world (John 18:36), and this King is a shepherd who goes looking for the lost (Ezekiel 34, John 10:11).
+
+A King who loves first asks for a response (1 John 4:19). The command to love God and neighbour is what that returned love looks like, and Matthew 25:40 says where it lands: whatever we do for the least, we do for Him.
+
+The piece ends on a personal failure, a time I failed to give to someone poor, and what Matthew 25:44 says about it. I did see Christ in that person. I just didn't look.
+
+*If He is King of all, then there is no one left for me to walk past.*`,
+  },
+
   {
     id: 'before-you-speak',
     title: 'Before You Speak',
@@ -38,7 +106,7 @@ Do I take the time to think before speaking?`,
     description: 'A congregation goes quiet when the Latin comes around, and the reason is not difficulty but comfort — and a comfort nobody questions is one nobody explains either.',
     tags: ['Reflection', 'Faith'],
     img: '',
-    highlight: true,
+    url: 'https://medium.com/@francis.pn/lost-in-translation-af1a7bf5ab51',
     body: `### A Reflection on Latin, and What We Traded It For
 
 I was at a Mass a few weeks back where most of the Mass parts were sung in Latin, the Kyrie, the Gloria, the Sanctus, the Pater Noster, and most people just stopped singing when it came around. Not really out of reverence, more because they didn't know what to do with it. Even the choir was struggling through it, and it wasn't for lack of the words, they had it all up on the slide with the music and everything, I think it was that they were doing it because they had to and not because they wanted to, you could kind of hear that in it.

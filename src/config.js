@@ -19,6 +19,7 @@ export const CFG = {
   links: [
     { label: "linkedin", emoji: "💼", url: "https://www.linkedin.com/in/francis-narcis/" },
     { label: "github", emoji: "⌥", url: "https://github.com/francis-p-n" },
+    { label: "medium", emoji: "✍️", url: "https://medium.com/@francis.pn" },
     { label: "email me", emoji: "✉️", url: "mailto:francis.pn.29757@gmail.com" },
   ],
 
@@ -191,7 +192,7 @@ export const CFG = {
     { q: "What's your strongest area?", a: "Data science. That's what I'm studying at Monash and where most of my technical work sits." },
     { q: "Is Ekklesia open to contributors or beta testers?", a: "Yes! The planned launch is mid 2027, and I'd love help from contributors and testers before then." },
     { q: "Can other churches use your projects?", a: "Yes, easyPresent is open source and built for live church presentation." },
-    { q: "Can I republish or respond to your articles?", a: "Please don't republish them, but responses are very welcome. I plan to write on Substack in the future too." },
+    { q: "Can I republish or respond to your articles?", a: "Please don't republish them, but responses are very welcome. Most of my writing now goes up on <a href=\"https://medium.com/@francis.pn\" target=\"_blank\" rel=\"noopener\">Medium</a> first, and the comments there are open." },
     { q: "Do you take speaking or pitching invitations?", a: "Yes, absolutely. Get in touch." },
     { q: "Can churches or youth groups ask you for help?", a: "Yes! I'm glad to help with tech, photography or mentoring." },
   ],
@@ -201,7 +202,7 @@ export const CFG = {
   siteUrl: "https://fpn-portfolio.vercel.app",
 
   /* Where the "everything else" link at the foot of the articles window points. */
-  substackUrl: "https://substack.com/@francispn",
+  mediumUrl: "https://medium.com/@francis.pn",
 
   /* Sound effect files, relative to the site root. Leave empty to disable. */
   sfxHover: "",

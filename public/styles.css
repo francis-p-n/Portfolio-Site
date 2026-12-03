@@ -1249,6 +1249,11 @@
       margin-top: 30px
     }
 
+    /* The way out to the full post on Medium, under a summary. */
+    .artMedium {
+      margin-top: 22px
+    }
+
     /* ── rendered markdown ── */
     .mdBody {
       color: var(--txt);

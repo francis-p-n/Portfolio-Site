@@ -70,6 +70,7 @@ function articlePages() {
         </div>
       </div>
       <div class="mdBody">${body}</div>
+      ${article.url ? `<a class="mBtn artMedium" href="${esc(article.url)}">${article.summary ? 'read the full post on medium' : 'also on medium'} →</a>` : ''}
       <a class="mBtn staticBack" href="/#/article/${article.id}">read this on the site</a>
     </div>
   </div>

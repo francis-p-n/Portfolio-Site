@@ -20,7 +20,7 @@ function featureCard(article) {
       ${meta ? `<p class="artMeta">${meta}</p>` : ''}
       <p class="artFeatTit">${escapeHtml(article.title)}</p>
       <p class="pDsc">${escapeHtml(article.description)}</p>
-      <span class="artGo">read article <span class="artArrow">→</span></span>
+      <span class="artGo">${article.summary ? 'read the summary' : 'read article'} <span class="artArrow">→</span></span>
     </article>`;
 }
 
@@ -40,8 +40,8 @@ export function renderArticlesHtml() {
   const feature = PUBLISHED.find(a => a.highlight) || PUBLISHED[0];
   const rest = PUBLISHED.filter(a => a !== feature);
 
-  const more = CFG.substackUrl
-    ? `<a class="artMore" href="${escapeHtml(CFG.substackUrl)}" target="_blank" rel="noopener">everything else on substack →</a>`
+  const more = CFG.mediumUrl
+    ? `<a class="artMore" href="${escapeHtml(CFG.mediumUrl)}" target="_blank" rel="noopener">everything else on medium →</a>`
     : '';
 
   if (!PUBLISHED.length) {
@@ -54,6 +54,14 @@ export function renderArticlesHtml() {
     ${featureCard(feature)}
     ${rest.length ? `<hr/><span class="sl">more writing</span><div class="artList">${rest.map(listRow).join('')}</div>` : ''}
     ${more}`;
+}
+
+/* Posts that live on Medium carry `url`. A summary post (`summary: true`)
+   shows only an overview here, so its link is the way to the full text. */
+function mediumLink(article) {
+  if (!article.url) return '';
+  const label = article.summary ? 'read the full post on medium' : 'also on medium';
+  return `<a class="mBtn artMedium" href="${escapeHtml(article.url)}" target="_blank" rel="noopener">${label} →</a>`;
 }
 
 export async function openArticleWindow(manager, id) {
@@ -85,6 +93,7 @@ export async function openArticleWindow(manager, id) {
         <button type="button" class="artShare" data-act="article:share" data-article="${escapeHtml(article.id)}">copy link</button>
       </div>
       <div class="mdBody">${body}</div>
+      ${mediumLink(article)}
       ${tagRow ? `<div class="tagRow artPageTags">${tagRow}</div>` : ''}
     </div>`,
   });
