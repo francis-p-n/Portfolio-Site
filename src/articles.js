@@ -20,7 +20,7 @@ function featureCard(article) {
       ${meta ? `<p class="artMeta">${meta}</p>` : ''}
       <p class="artFeatTit">${escapeHtml(article.title)}</p>
       <p class="pDsc">${escapeHtml(article.description)}</p>
-      <span class="artGo">${article.summary ? 'read the summary' : 'read article'} <span class="artArrow">→</span></span>
+      <span class="artGo">${article.summary ? 'read more' : 'read article'} <span class="artArrow">→</span></span>
     </article>`;
 }
 

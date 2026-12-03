@@ -21,17 +21,15 @@ export const ARTICLES = [
     url: 'https://medium.com/@francis.pn/what-is-christian-holiness-and-why-love-of-neighbour-is-the-proof-93a40b34bf42',
     summary: true,
     highlight: true,
-    body: `*This is a summary. The full piece is on Medium.*
+    body: `In December 1983, a pope walked into a prison in Rome and sat down with the man who had tried to kill him.
 
-The piece opens on three stories of holiness in practice.
+At Auschwitz, a Franciscan friar offered to die in the starvation bunker so that a stranger with a family could live.
 
-- **John Paul II.** In December 1983, two years after he was shot, he went to Rebibbia prison and forgave Mehmet Ali Agca face to face.
-- **Maximilian Kolbe.** At Auschwitz he offered to take the place of Franciszek Gajowniczek and died in the starvation bunker.
-- **The martyrs of Libya, 2015.** Twenty Coptic Christians from Egypt were killed alongside Matthew Ayariga from Ghana, who stood with them and said their God was his God.
+In 2015 in Libya, a man from Ghana looked at the twenty Egyptian Christians about to be killed beside him and said their God was his God.
 
-From there I argue that holiness is more than inner devotion or right doctrine. A real relationship with Christ has to produce love for the people around us, because the two great commandments come as a pair (Matthew 22:37–39). If God is love (1 John 4:8), then holiness has to be visible, a light that is not hidden (Matthew 5:14). For a lot of people, the way we treat them is the only Gospel they will ever read.
+None of them were writing theology. But all three answer a question most of us quietly get wrong: what does it actually mean to be holy?
 
-The three stories share one root: a love so full that it overflows onto the people around it.`,
+We tend to file holiness under private prayer, right belief, or the feeling we get in church. I think that's only half of it, and the other half is the part that costs something. So what did these three have that we keep missing, and why does it come down to the people standing right next to us?`,
   },
 
   {
@@ -43,16 +41,13 @@ The three stories share one root: a love so full that it overflows onto the peop
     img: '',
     url: 'https://medium.com/@francis.pn/is-liturgy-natural-9c23d4921366',
     summary: true,
-    body: `*This is a summary. The full piece is on Medium.*
+    body: `Walk into churches across different denominations and different languages, and something odd keeps happening. Without anyone coordinating it, they land on the same shape: you gather, you hear the Word, you come to the table, and you're sent out.
 
-Walk into most churches, in almost any language or denomination, and the service follows a similar order: gathering, the Word, the table, and a sending out. This piece asks why.
+So where does that shape come from?
 
-- **Where the word comes from.** *Leitourgia* was ordinary Greek for a public service. The popular "work of the people" reading is contested, and the earliest Christian descriptions, like Justin Martyr's account of Sunday worship in Rome around 150, already show the fourfold shape.
-- **Order in creation.** Genesis 1 is a story of ordering, and Paul asks that worship be done "decently and in order" (1 Corinthians 14:40). Augustine called peace "the tranquillity of order".
-- **When form goes dead.** The prophets warn against worship that is only lip service (Isaiah 29:13, Amos 5:21–24). But Jesus himself gave a set prayer (Matthew 6:9), and repetition, as James K. A. Smith argues, is what forms us.
-- **The sending matters.** Liturgy does not end at the altar. It sends people out into the week.
+The easy answer is habit, something the early Church was already doing by 150 AD that everyone simply kept. But I wanted to chase a stranger possibility: that the shape isn't arbitrary at all, and that it echoes an order written into creation from the first page of Genesis.
 
-The conclusion: liturgy, at its core, is meant to draw us into a rhythm that promotes worship.`,
+That raises a problem of its own. The prophets had harsh words for worship that kept the form and lost the heart. So is saying the same words every week how faith deepens, or how it quietly dies?`,
   },
 
   {
@@ -64,17 +59,13 @@ The conclusion: liturgy, at its core, is meant to draw us into a rhythm that pro
     img: '',
     url: 'https://medium.com/@francis.pn/the-love-of-the-king-reciprocated-ff4a13eef695',
     summary: true,
-    body: `*This is a summary. The full piece is on Medium.*
+    body: `"Jesus is King" is one of those phrases that's easy to say without picturing anything. What kind of King, exactly? And what does His kingship ask of the people under it?
 
-Written for Christ the King Sunday, the last Sunday before Advent, around the Gospel of the sheep and the goats (Matthew 25:31–46).
+On Christ the King Sunday, the Gospel the Church reads isn't a coronation. It's the sheep and the goats, and a King who says that whatever you did for the least of these, you did for Him.
 
-"Jesus is King" is easy to say without picturing it. Scripture's claim is total: all authority (Matthew 28:18), all things held together in Him (Colossians 1:17). If the world does not look ruled, that is because His kingdom is not from this world (John 18:36), and this King is a shepherd who goes looking for the lost (Ezekiel 34, John 10:11).
+I wrote this one partly because of a moment I'm not proud of, a time I failed to give to someone poor, and what Matthew 25 had to say to me about it afterwards.
 
-A King who loves first asks for a response (1 John 4:19). The command to love God and neighbour is what that returned love looks like, and Matthew 25:40 says where it lands: whatever we do for the least, we do for Him.
-
-The piece ends on a personal failure, a time I failed to give to someone poor, and what Matthew 25:44 says about it. I did see Christ in that person. I just didn't look.
-
-*If He is King of all, then there is no one left for me to walk past.*`,
+If He really is King of everyone, what does that make the person I chose not to help?`,
   },
 
   {
