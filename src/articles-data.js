@@ -12,6 +12,22 @@
    ============================================================ */
 export const ARTICLES = [
   {
+    id: 'reconciliation-must-lead-to-change',
+    title: 'Reconciliation Must Lead to Change',
+    date: '2026-12-11',
+    description: 'Confession can quietly become a free card we play and forget. Forgiveness is real, but it was never meant to be the only thing that changes.',
+    tags: ['Faith', 'Confession'],
+    img: '',
+    url: 'https://medium.com/@francis.pn/reconciliation-must-lead-to-change-13e409de312e',
+    summary: true,
+    body: `In Advent and Lent, Malaysian parishes fill up for penitential services, with twenty or thirty priests hearing confessions in a single evening. The queue moves, the words come out, and many of us walk away having said what we usually say.
+
+Somewhere in that routine, a question gets easy to skip: is confession a place where something actually changes, or has it quietly become a free card we play and then ignore?
+
+This one is for the people who go often and for the people who haven't been in years. You don't need any theology to follow it. And if you've ever fallen into the same sin again the week after, you'll want to read what I think that does and doesn't say about your confession, and what to do before, during and after you walk in.`,
+  },
+
+  {
     id: 'christian-holiness-love-of-neighbour',
     title: 'What Is Christian Holiness and Why Love of Neighbour Is the Proof',
     date: '2026-11-03',
