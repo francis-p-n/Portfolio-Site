@@ -12,6 +12,24 @@
    ============================================================ */
 export const ARTICLES = [
   {
+    id: 'gods-way-is-never-the-easy-way',
+    title: 'God’s Way Is Never the Easy Way',
+    date: '2026-12-18',
+    description: 'Staying where we are rarely looks dramatic. It is usually very quiet, and it is easier than the step Christ is asking us to take.',
+    tags: ['Faith', 'Discipleship'],
+    img: '',
+    url: 'https://medium.com/@francis.pn/gods-way-is-never-the-easy-way-c3514d544dd7',
+    summary: true,
+    body: `Say there's a really difficult exam in front of you. You can drop out, and the difficulty goes away immediately. Or you can study, knowing it won't be easy. Dropping out ends the struggle, but it also ends whatever you were struggling towards.
+
+Faith is very much like this, and the staying put is usually quiet. I could be praying more, reading my Bible, joining a ministry. It's just easier to stay where I am.
+
+But didn't Jesus say His yoke is easy and His burden is light? So why should following Him feel so hard, and why bother when it does?
+
+My own answer goes back to the first time I spoke at a camp, when I very nearly asked someone else to take my session, and forward to Peter stepping out of the boat. He starts to sink, and most of us stop the story there. I don't think we should.`,
+  },
+
+  {
     id: 'reconciliation-must-lead-to-change',
     title: 'Reconciliation Must Lead to Change',
     date: '2026-12-11',
@@ -20,6 +38,7 @@ export const ARTICLES = [
     img: '',
     url: 'https://medium.com/@francis.pn/reconciliation-must-lead-to-change-13e409de312e',
     summary: true,
+    highlight: true,
     body: `In Advent and Lent, Malaysian parishes fill up for penitential services, with twenty or thirty priests hearing confessions in a single evening. The queue moves, the words come out, and many of us walk away having said what we usually say.
 
 Somewhere in that routine, a question gets easy to skip: is confession a place where something actually changes, or has it quietly become a free card we play and then ignore?
@@ -36,7 +55,6 @@ This one is for the people who go often and for the people who haven't been in y
     img: '',
     url: 'https://medium.com/@francis.pn/what-is-christian-holiness-and-why-love-of-neighbour-is-the-proof-93a40b34bf42',
     summary: true,
-    highlight: true,
     body: `In December 1983, a pope walked into a prison in Rome and sat down with the man who had tried to kill him.
 
 At Auschwitz, a Franciscan friar offered to die in the starvation bunker so that a stranger with a family could live.

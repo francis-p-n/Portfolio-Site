@@ -116,6 +116,10 @@ export const CFG = {
       event: "Church camp", date: "2025",
       photos: [{ img: "images/eucharist.webp", caption: "Eucharistic adoration at the closing night." }],
     },
+    {
+      event: "At prayer", date: "2026",
+      photos: [{ img: "images/prayer.webp", caption: "Heads bowed at the foot of the steps." }],
+    },
   ],
 
   /* Rendered in the about window as the career section. */
