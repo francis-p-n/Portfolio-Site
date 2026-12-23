@@ -117,7 +117,7 @@ export const CFG = {
       photos: [{ img: "images/eucharist.webp", caption: "Eucharistic adoration at the closing night." }],
     },
     {
-      event: "At prayer", date: "2026",
+      event: "Rite of Dedication, Church of Our Lady of Guadalupe, Puchong", date: "2026",
       photos: [{ img: "images/prayer.webp", caption: "Heads bowed at the foot of the steps." }],
     },
   ],
