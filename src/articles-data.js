@@ -12,6 +12,22 @@
    ============================================================ */
 export const ARTICLES = [
   {
+    id: 'waiting-in-hope',
+    title: 'Waiting in Hope',
+    date: '2026-12-24',
+    description: 'By the end of Christmas Day a quiet question creeps in: was that it? Hope has to be something that is still true on the third of February.',
+    tags: ['Faith', 'Christmas'],
+    img: '',
+    url: 'https://medium.com/@francis.pn/waiting-in-hope-fe34a5e82f1a',
+    summary: true,
+    body: `Picture the end of Christmas Day. The wrapping paper is in a bag by the door, the relatives have gone home or gone quiet, and you're sitting with a plate of leftovers, scrolling through everyone else's photos. Then comes a thought most of us have and almost never say out loud: so, was that it?
+
+I think a big part of the reason is what we've done to Christmas. Once a year we take the baby Jesus out of the box, say something kind about Him, and put Him back in January. A baby we visit once a year can't carry hope.
+
+Abraham, Moses and David all died still waiting. Simeon took a child into his arms and his waiting ended. We live after that moment, so what exactly are we still waiting for, and where is He on the worst day of your year?`,
+  },
+
+  {
     id: 'gods-way-is-never-the-easy-way',
     title: 'God’s Way Is Never the Easy Way',
     date: '2026-12-18',
